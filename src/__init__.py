@@ -1,1 +1,1 @@
-"""ASCII-rendered wormhole animation."""
+"""Cinematic pixel-art profile animation."""
