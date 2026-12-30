@@ -1,0 +1,1 @@
+"""ASCII-rendered wormhole animation."""
